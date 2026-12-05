@@ -144,6 +144,16 @@
   pointer-events: none;
 }
 
+/* Cara: dos ojos paramétricos centrados sobre la esfera. */
+.orb-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
 .orb-sphere {
   position: relative;
   width: 58%;
